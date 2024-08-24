@@ -130,3 +130,9 @@
 	- [MM] Replacing basic pong with Server-side Pong and Implementing an API
 	- [MM] Enabling Pong Gameplay via CLI against Web Users with API Integration
 
+### Requirements Diagram 
+
+![ft_transcendence](https://github.com/user-attachments/assets/60af3231-3e2e-4a3b-8930-52ae0c07edae)
+
+
+
