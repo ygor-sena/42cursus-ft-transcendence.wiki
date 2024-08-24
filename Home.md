@@ -134,5 +134,6 @@
 
 ![ft_transcendence](https://github.com/user-attachments/assets/60af3231-3e2e-4a3b-8930-52ae0c07edae)
 
+### Docs to organize the group process
 
-
+[ft_transcendence_vilaEramos6.pdf](https://github.com/user-attachments/files/16734706/ft_transcendence_vilaEramos6.pdf)
