@@ -1,0 +1,132 @@
+## Summary of every possible requirement for ft_transcendence
+
+[_MM_] means Major Module. 
+[_mm_] means Minor Module.
+
+- **Minimal specs**
+	- _Stacks to use_
+		- Backend: Ruby or Framework module
+		- Front: Javascript or Frontend module
+		- Google Chrome compatibility
+			- no unhandled errors or warnings displayed by the browser
+		- Docker to launch app
+	- _Game specs_
+		- Players participate in live Pong Game
+			- Remote players module enhances this spec
+		- Players should be able to propose a tournament
+		- Registration system
+			- Standard User Management module enhances this spec
+		- Matchmaking system
+		- Graphics module can override FrontEnd module
+	- _Security concerns_
+		- Passwords in DB must be hashed
+		- Protection against SQL injections
+		- Enable HTTPS
+		- User and form validation on the server side
+- **Web modules**
+	- [MM] Use a framework as backend
+		- Django
+	- [MM] Store the score of a tournament in the Blockchain
+		- Ethereum and Solidity
+	- [mm] Use a database for the backend
+		- PostgreSQL
+			- Requirement for Backend Framework module
+- **User management**
+	- [MM] Specs for std user management, auth and users across tournaments
+	- [MM] Implement a remote authentication
+		- OAuth 2.0 with 42
+			- Integrate the auth system, allowing users to securely sign in
+			- Obtain the necessary credentials and permissions from the authority to enable a secure login
+			- Implement user-friendly login and authorization flows that adhere to best practices and security standards
+			- Ensure the secure exchange of authentication tokens and user information between the web application and the authentication provider
+- **Gameplay and user experience**
+	- [MM] Remote players
+	- [MM] Multiple players
+	- [MM] Live chat
+		- The user should be able to send direct messages to other users.
+		- The user should be able to block other users.
+		- The user should be able to invite other users to play a Pong game through the chat interface. 
+		- The tournament system should be able to warn users expected for the next game.
+		- The user should be able to access other players profiles through the chat interface
+	- [mm] Game customization options
+		- Offer customization features, such as power-ups, attacks, or different maps
+		- Allow users to choose a default version of the game with basic features 
+		- Ensure that customization options are available and applicable to all games offered on the platform
+		- Implement user-friendly settings menus or interfaces for adjusting game parameters.
+		- Maintain consistency in customization features across all games to provide a unified user experience
+- **IA Algorithms**
+	- [MM] Introduce an AI opponent
+		- Develop an AI opponent that provides a challenging and engaging gameplay experience for users
+		- The AI must replicate human behavior in keyboard input simulation
+		- Implement AI logic and decision-making processes
+		- Explore technique to create an effective AI player without relying on A\*
+		- Ensure that the AI adapts to different gameplays and user interactions
+	- [mm] User and Game stats dashboards
+		- Develop a separate dashboard for game sessions
+		- Ensure the dashboards are intuitive and informative
+		- Users can explore their own game history and performance
+		- Feel free to add any useful metrics
+- **Cybersecurity**
+	- [MM] Implement WAF/ModSecurity with Hardened Configuration and HashiCorp Vault for Secrets Management
+		- Configure and deploy a Web Application Firewall (WAF) and ModSecurity with a strict and secure configuration to protect against web-based attacks
+		- Integrate HashiCorp Vault to securely manage and store sensitive information
+	- [MM] Implement Two-Factor Authentication (2FA) and JWT
+		- Implement 2FA
+		- Use JWT as a secure method
+		- Provide a user-friendly setup process for enabling 2FA, with options for SMS codes, authenticator apps, or email-based verification
+		- Ensure that JWT tokens are issued and validated securely to prevent unauthorized access to user accounts and sensitive data.
+	- [mm] GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion
+		- Implement GDPR-compliant features
+		- Provide tools for users to manage their local data
+		- Streamlined process for permanent user deletion data
+		- Clear, easy and transparent communication with users about their data privacy rights
+- **Devops**
+	- [MM] Infrastructure Setup with ELK (Elasticsearch, Logstash, Kibana) for Log Management
+	- [MM] Designing the backend as microservices
+	- [mm] Monitoring system
+		- Prometheus and Grafana
+- **Gaming**
+	- [MM] Add another game with user history and matchmaking
+		- Develop a new game
+		- Implement user history tracking
+		- Create a matchmaking system
+		- Ensure both the two above are stored securely and up-to-date
+		- Optimize the performance
+	- [mm] Game customization options
+		- Same requirements as Gameplay and User experience modules
+- **Graphics**
+	- [MM] Implementing advanced 3D techniques
+		- ThreeJS/WebGL to achieve desired visual effects
+			- Advanced 3D Graphics
+			- Immersive gameplay
+			- Technology integration
+- **Accessibility**
+	- [MM] Support on all devices
+		- Make sure the website is responsive
+		- Users can use different input methods to interact
+	- [mm] Expanding browser compatibility
+		- Extend compatibility to one more browser
+		- Conduct testing and optimization in the new browser
+		- Addres any compatibility issues that may arise
+		- Ensure a consistent user experience
+	- [mm] Multiple language supports
+		- Support for a minimum of three languages
+		- Provide a language switcher or selector
+		- Ensure the navigation is seamless
+		- Consider the use of language packs or localization libraries
+	- [mm] Add accessibility for visually impaired users
+		- Support for screen readers and assistive technologies.
+		- Clear and descriptive alt text for images.
+		- High-contrast color scheme for readability.
+		- Keyboard navigation and focus management.
+		- Options for adjusting text size.
+		- Regular updates to meet accessibility standards.
+	- [mm] Server-side rendering (SSR) integration
+		- Implement SSR
+		- Ensure content is pre-rendered
+		- Optimize SEO by providing search engines with pre-rendered HTML content.
+		- Maintain a consistent user experience while benefiting from the advantages of SSR
+- **Object oriented**
+	- [MM] Replacing basic pong with Server-side Pong and Implementing an API
+	- [MM] Enabling Pong Gameplay via CLI against Web Users with API Integration
+
